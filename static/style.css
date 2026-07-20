@@ -1,29 +1,76 @@
+/* 1. Estilos Globales */
 body {
-font-family: Arial, sans-serif;
-max-width: 600px;
-margin: 40px auto;
-padding: 0 20px;
-color: #222;
-}
-form {
-display: flex;
-flex-direction: column;
-gap: 10px;
-margin-top: 20px;
-}
-input {
-padding: 8px;
-}
-button {
-padding: 10px;
-background: #0E3696;
-color: white;
-border: none;
-cursor: pointer;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: #333;
+    background-color: #f9f9f9; 
 }
 
-#img{
-    width: 400px;
-    height: 400px;
-    margin-left: 100px;
+main {
+    background: white;
+    padding: 30px;
+    border-radius: 15px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+}
+
+h1 {
+    text-align: center;
+    color: #0E3696;
+    margin-bottom: 20px;
+}
+
+#img {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto 20px auto; 
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+label {
+    font-weight: 600;
+    font-size: 0.9em;
+    color: #555;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0E3696;
+    box-shadow: 0 0 5px rgba(14, 54, 150, 0.2);
+}
+
+button {
+    padding: 14px;
+    background: #0E3696;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+    background: #0b2a75;
+    transform: translateY(-2px); 
+}
+
+button:active {
+    transform: translateY(0);
 }

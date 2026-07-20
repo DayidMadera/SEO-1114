@@ -1,0 +1,50 @@
+
+.message-container {
+    text-align: center; 
+    padding: 40px;
+}
+
+.icon-success {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.message-container h1 {
+    color: #0E3696;
+    margin-bottom: 15px;
+}
+
+.message-container p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.btn-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 35px;
+    
+
+    background: linear-gradient(135deg, #0E3696, #184bb8);
+    
+    color: white;
+    text-decoration: none;
+    border-radius: 50px; 
+    font-weight: bold;
+    font-size: 1.1em;
+    box-shadow: 0 4px 15px rgba(14, 54, 150, 0.3);
+    transition: all 0.3s ease;
+    border: none; 
+}
+
+.btn-link:hover {
+
+    background: linear-gradient(135deg, #184bb8, #0E3696);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(14, 54, 150, 0.4);
+}
+
+.btn-link:active {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(14, 54, 150, 0.4);
+}
