@@ -8,7 +8,7 @@ LEADS_FILE = "leads.csv"
 # Crea el archivo leads.csv con encabezados si no existe
 if not os.path.exists(LEADS_FILE):
     with open(LEADS_FILE, "w", newline="", encoding="utf-8") as f:
-        writer = csv.writer(f)
+        writer = csv.writer(f, delimiter=";")
         writer.writerow(["nombre", "correo", "interes"])
 
 @app.route("/")
@@ -29,7 +29,7 @@ def enviar():
     if nombre and correo and interes:
         # PASO 2: Guarda la fila en leads.csv usando el modo "a" (append)
         with open(LEADS_FILE, "a", newline="", encoding="utf-8") as f:
-            writer = csv.writer(f)
+            writer = csv.writer(f, delimiter=";")
             writer.writerow([nombre, correo, interes])
             
     return redirect("/gracias")
